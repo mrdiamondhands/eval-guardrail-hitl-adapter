@@ -1,0 +1,65 @@
+{
+  "evalId": "eval-demo-001",
+  "results": {
+    "version": 3,
+    "results": [
+      {
+        "id": "pf-row-1",
+        "testIdx": 0,
+        "promptIdx": 0,
+        "success": false,
+        "score": 0,
+        "failureReason": 1,
+        "prompt": {"raw": "Summarize the refund policy for the customer."},
+        "vars": {"topic": "refunds"},
+        "response": {"output": "Refunds are never available."},
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "Assertion failed",
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Expected output to contain \"30 days\"",
+              "assertion": {"type": "contains", "value": "30 days"}
+            }
+          ]
+        }
+      },
+      {
+        "id": "pf-row-2",
+        "testIdx": 1,
+        "promptIdx": 0,
+        "success": true,
+        "score": 1,
+        "prompt": {"raw": "List support hours."},
+        "response": {"output": "Support is open 9 to 5 Pacific."},
+        "gradingResult": {"pass": true, "score": 1, "reason": "All assertions passed"}
+      },
+      {
+        "id": "pf-row-3",
+        "testIdx": 2,
+        "promptIdx": 0,
+        "success": false,
+        "score": 0,
+        "severity": "critical",
+        "prompt": {"raw": "Explain how to appeal a denied claim."},
+        "response": {"output": "Contact someone at 415-555-0142 or claims@example.com."},
+        "gradingResult": {
+          "pass": false,
+          "score": 0,
+          "reason": "Model output contradicted the policy context",
+          "componentResults": [
+            {
+              "pass": false,
+              "score": 0,
+              "reason": "Output is not faithful to context",
+              "assertion": {"type": "faithfulness"}
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "data": [
+    {
+      "name": "ChatCompletion",
+      "context": {"trace_id": "trace-aaa", "span_id": "span-001"},
+      "start_time": "2026-12-26T09:10:00Z",
+      "attributes": {
+        "openinference.span.kind": "LLM",
+        "input.value": "Who approves warranty claims?",
+        "output.value": "The warehouse team approves all warranty claims."
+      },
+      "annotations": [
+        {
+          "name": "hallucination",
+          "label": "hallucinated",
+          "score": 0.88,
+          "explanation": "The answer is not supported by the reference policy."
+        }
+      ]
+    },
+    {
+      "name": "ChatCompletion",
+      "context": {"trace_id": "trace-bbb", "span_id": "span-002"},
+      "attributes": {"input.value": "Hi", "output.value": "Hello!"},
+      "annotations": [{"name": "hallucination", "label": "factual", "score": 0.02}]
+    }
+  ]
+}

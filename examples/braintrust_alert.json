@@ -1,0 +1,20 @@
+{
+  "alert": {"id": "bt-alert-1", "name": "Factuality drop", "threshold": 0.6},
+  "rows": [
+    {
+      "id": "bt-row-1",
+      "experiment_id": "bt-exp-1",
+      "input": "What is the warranty length?",
+      "output": "Five years.",
+      "expected": "One year.",
+      "scores": {"Factuality": 0.2, "Helpfulness": 0.9}
+    },
+    {
+      "id": "bt-row-2",
+      "experiment_id": "bt-exp-1",
+      "input": "Thanks!",
+      "output": "You're welcome.",
+      "scores": {"Factuality": 0.95}
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "type": "score.created",
+  "payload": {
+    "id": "lf-score-1",
+    "traceId": "lf-trace-1",
+    "name": "correctness",
+    "value": 0,
+    "stringValue": "FAIL",
+    "dataType": "CATEGORICAL",
+    "source": "EVAL",
+    "comment": "The response gave the wrong return address.",
+    "timestamp": "2026-12-26T09:12:00Z"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "callId": "gr-call-1",
+  "rawLlmOutput": "Call me at (212) 555-0199 for the secret discount.",
+  "validatedOutput": null,
+  "validationPassed": false,
+  "validationSummaries": [
+    {
+      "validatorName": "competitor_check",
+      "validatorStatus": "fail",
+      "propertyPath": "$",
+      "failureReason": "Output offered an unapproved discount."
+    }
+  ],
+  "error": null
+}

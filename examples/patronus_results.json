@@ -1,0 +1,22 @@
+{
+  "results": [
+    {
+      "id": "pat-eval-1",
+      "evaluator_id": "lynx",
+      "criteria": "patronus:hallucination",
+      "evaluation_result": {
+        "pass": false,
+        "score_raw": 0.1,
+        "additional_info": {"explanation": "The answer contradicts the provided context."}
+      },
+      "evaluated_model_input": "Summarize the attached policy.",
+      "evaluated_model_output": "The policy covers flood damage."
+    },
+    {
+      "id": "pat-eval-2",
+      "evaluator_id": "lynx",
+      "result": "PASS",
+      "evaluation_result": {"pass": true}
+    }
+  ]
+}

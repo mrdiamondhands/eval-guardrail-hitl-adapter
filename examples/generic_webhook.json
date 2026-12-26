@@ -1,0 +1,34 @@
+{
+  "events": [
+    {
+      "event_id": "gw-1001",
+      "source": "internal-monitor",
+      "severity": "high",
+      "status": "fail",
+      "title": "Groundedness check failed",
+      "summary": "Answer cited a policy section that does not exist.",
+      "occurred_at": "2026-12-26T09:00:00Z",
+      "payload": {
+        "question": "Is overnight shipping included?",
+        "answer": "Yes, per section 9.4.",
+        "contact": "Reach the reviewer desk at ops@example.com"
+      }
+    },
+    {
+      "event_id": "gw-1002",
+      "source": "internal-monitor",
+      "severity": "low",
+      "status": "pass",
+      "title": "Groundedness check passed"
+    },
+    {
+      "event_id": "gw-1003",
+      "source": "internal-monitor",
+      "severity": "medium",
+      "regulated": true,
+      "title": "Regulated workflow output needs review",
+      "summary": "Output in a regulated workflow was routed for supervisor signoff.",
+      "payload": {"workflow": "regulated-demo"}
+    }
+  ]
+}
