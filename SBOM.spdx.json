@@ -1,0 +1,545 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "hitl-adapter-0.1.0",
+  "documentNamespace": "https://hivibesllc.com/spdx/hitl-adapter-0.1.0-aafeaafb4b78474bb6b39663ad5686ef",
+  "creationInfo": {
+    "created": "2026-12-26T11:37:09Z",
+    "creators": [
+      "Organization: Hi Vibes LLC",
+      "Tool: hivibes-local-sbom-generator-1.0"
+    ],
+    "comment": "Generated locally from tracked source files (excluding .git/ and __pycache__/). Runtime dependencies only; test-only tools such as pytest are not listed."
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-Main",
+      "name": "hitl-adapter",
+      "versionInfo": "0.1.0",
+      "downloadLocation": "https://github.com/mrdiamondhands/eval-guardrail-hitl-adapter",
+      "filesAnalyzed": true,
+      "packageVerificationCode": {
+        "packageVerificationCodeValue": "a0dd278d2087d61c12024aa329fe0308e91db71b"
+      },
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "MIT",
+      "copyrightText": "Copyright (c) 2026 Hi Vibes LLC",
+      "supplier": "Organization: Hi Vibes LLC",
+      "primaryPackagePurpose": "LIBRARY"
+    }
+  ],
+  "files": [
+    {
+      "SPDXID": "SPDXRef-File-.gitignore",
+      "fileName": "./.gitignore",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "de23b9bc3959fc1910ae65ed927623f984517821"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "8a464edac17673a239b46ff8f6ce11f630b111e7072df58474f59c376b1f1271"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-LICENSE",
+      "fileName": "./LICENSE",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3bf3a15607bf1f20e28f7450b5100ac1a6f401b3"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "74b500f5e71a7b67ebce40e6e2e369fe1f3234241dea9827f2744116e1fb5f76"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-README.md",
+      "fileName": "./README.md",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "593fa1e5cf614b05b8331ea683d42fb2e685a389"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "e083758623f577c07eedc709c36afb9b746d47eca76c10032c5360923b1a6252"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-braintrust-alert.json",
+      "fileName": "./examples/braintrust_alert.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "06940262c4e93b9af209384b6b0b612fb09ae286"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5c767211cf2ed864842ede884cc988f1762b3ce5dd75c6b07d35f4674524cc63"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-deepeval-results.json",
+      "fileName": "./examples/deepeval_results.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "06bcfcd926783fca7f75d18080e2f8c90b363cc9"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4dbbf5a93b39f1445477e3e56f44bf8852362fdd46634b937d4ff35ffb9fb9ad"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-generic-webhook.json",
+      "fileName": "./examples/generic_webhook.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "1a5f0fb58563fc04288fa5043d5540cb11fd601f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9178986e7813096df83719fb2d5bd336e31c973fe58751293cfbc8fdcc978388"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-guardrails-outcome.json",
+      "fileName": "./examples/guardrails_outcome.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "8386048bd8a8a4234597e43f7a888bf67eb534bb"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5c2259dbb3fcbe5f337b7376585a1e0b8efe8715afc83088f96a46f342a0d858"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-lakera-guard-flagged.json",
+      "fileName": "./examples/lakera_guard_flagged.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "2b4664f2534d3519e2f9bb3f477d03c432cce463"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "ab1ca5c04ee0fb55997ba80d0bb33e8d5b33501b63ae7bb1f22d2f5be6a877c2"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-langfuse-score-webhook.json",
+      "fileName": "./examples/langfuse_score_webhook.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "25f044857014e98c7d84a8d5139bda6abe24efc6"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "b1c1b5c23b83d57a265137209a1e52f00d0e9defdbb294261b695913054562f6"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-patronus-results.json",
+      "fileName": "./examples/patronus_results.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ff402885216fb446374dcfdbbf9aac44f58d6f3f"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2e83d967e30b06e9a9ca310a6387a6a073a83b43050f9fd98993b9cfbac9ceb9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-phoenix-spans.json",
+      "fileName": "./examples/phoenix_spans.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ca6bee82e923fdc5bc1ce6d4d7d44ccf8f8571aa"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "44ebb268a0bd4610ef6e8f62f0f46154dec845eff7ae4ee1d39de252815946b9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-examples-promptfoo-results.json",
+      "fileName": "./examples/promptfoo_results.json",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "3da6dbe4df0497cacb2aa1df60c04cdac7159161"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d15a989c2926fd63438b09d98b58eeeeaa648f031f95f9d75a370ee5b2f6c115"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-pyproject.toml",
+      "fileName": "./pyproject.toml",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "50d090de4fcb1ead712f776d55efacfb640985a1"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "afb8e6c3536281e170115d9e3d10b833f3cb7837febbd253e52ec676880a8865"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-src-hitl-adapter---init--.py",
+      "fileName": "./src/hitl_adapter/__init__.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "905f88c96ee6b31c8c1510a13b31f52af845195d"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f26889966b52c173267fffc1cc3be68e7dfc7aeaaaed6b2f0479ad40ccd314ce"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-src-hitl-adapter---main--.py",
+      "fileName": "./src/hitl_adapter/__main__.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "b76c723ea0ae3c4da1799e145c9199847b95a639"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-src-hitl-adapter-cli.py",
+      "fileName": "./src/hitl_adapter/cli.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6e77cbd602c97c1bf84366611b329378738f99ec"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "1946af3952a8b67a09290a1b5a4925c81ea86d0ba31694a48e511a81d192f9fe"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-src-hitl-adapter-models.py",
+      "fileName": "./src/hitl_adapter/models.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "26fbb18259d3152e63db7bdc573ba80b22a44f41"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6edea30bd29715cb5826b22bcee96bcb7d85a6718176ef760ab096c3220c65e2"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-src-hitl-adapter-parsers.py",
+      "fileName": "./src/hitl_adapter/parsers.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e1b1b7642daa5f97a52c5c5ececba650983d56ed"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "fbca316d8baa2d8fc1b21598d8b3dd98a463af61533b33e93afe5475e344bd79"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-src-hitl-adapter-router.py",
+      "fileName": "./src/hitl_adapter/router.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "6b416d9c2022699bc2ac6502f9a876d9f36f7b3e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "35d1913c6030be54495ed7ea943488d289cf0a356f834aeaaa03a1a0e971c41c"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-tests-conftest.py",
+      "fileName": "./tests/conftest.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "d441e89d8231e3bf29b1fc4b2becf87a63a8030e"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6e0531e0a0c50b8b0c9966c64985fc5f665078972c35897dc094b9639ba9f8e0"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-tests-test-cli.py",
+      "fileName": "./tests/test_cli.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "79cee41aa0bbc5e63e18ebcddbcad09d85bdd376"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5f534c6d8cf0cdf66aa4b23b35fc1984c2949a253d22e9f7e6a863646dcaa364"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-tests-test-local-api-integration.py",
+      "fileName": "./tests/test_local_api_integration.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e5ded85d6eef9543d6b487a6b2dd7967c440e35d"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6fe6b9b73b84592ee0a833a3bdef64014daafd60142f5056775f7e820850b7ed"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-tests-test-parsers.py",
+      "fileName": "./tests/test_parsers.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "ca5e62e3b7f3c13806fe101c03dce027d7cf961b"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f036633f52af1630bc0d01f7528e1f66aa774fd1bee27866e88d79c2192e71d9"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    },
+    {
+      "SPDXID": "SPDXRef-File-tests-test-router.py",
+      "fileName": "./tests/test_router.py",
+      "checksums": [
+        {
+          "algorithm": "SHA1",
+          "checksumValue": "e8db9668905c9af86951df4dfc672b85ea6e96ce"
+        },
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0f56032882433f008b629357f9273e5f81e210afc33a92aad02b347b0f0b46ce"
+        }
+      ],
+      "licenseConcluded": "NOASSERTION",
+      "copyrightText": "NOASSERTION"
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-Package-Main"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-.gitignore"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-LICENSE"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-README.md"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-braintrust-alert.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-deepeval-results.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-generic-webhook.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-guardrails-outcome.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-lakera-guard-flagged.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-langfuse-score-webhook.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-patronus-results.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-phoenix-spans.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-examples-promptfoo-results.json"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-pyproject.toml"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-src-hitl-adapter---init--.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-src-hitl-adapter---main--.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-src-hitl-adapter-cli.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-src-hitl-adapter-models.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-src-hitl-adapter-parsers.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-src-hitl-adapter-router.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-tests-conftest.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-tests-test-cli.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-tests-test-local-api-integration.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-tests-test-parsers.py"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Main",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-File-tests-test-router.py"
+    }
+  ]
+}
