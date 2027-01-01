@@ -9,3 +9,5 @@ trust-layer-readme-check.txt
 .DS_Store
 dist/
 build/
+.hitl-adapter-ledger/
+
