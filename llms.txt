@@ -1,0 +1,35 @@
+# eval-guardrail-hitl-adapter
+
+> MIT-licensed Python library and command-line tool from Hi Vibes LLC. It reads failed or flagged results from Promptfoo, DeepEval, Arize Phoenix, Langfuse, Braintrust, Patronus, Lakera Guard, Guardrails AI, or a generic webhook, turns each failure into a human-review ticket, and records accepted tickets in a per-tenant SHA-256 hash-chained tamper-evident receipt chain. The default path runs locally and needs no API keys.
+
+## Install
+
+Python 3.9 or later. The core uses only the Python standard library.
+
+    python3 -m pip install .
+    hitl-adapter sources
+
+## Commands
+
+- sources: list the nine supported source formats
+- ingest: parse a source file and create review tickets
+- verify-chain: verify one tenant's local receipt chain offline
+
+## Scope and disclaimers
+
+- A ticket records that an automated check failed or flagged something. It is not a compliance approval, and it is not a substitute for counsel.
+- Receipts produced by this tool are SHA-256 hash-chained tamper-evident receipts. They are not a SEC Rule 17a-4 compliant recordkeeping archive.
+- The hosted Metered Verification API endpoint is not live yet. The adapter ships with a local offline transport.
+- Not legal advice. Hi Vibes LLC is not a law firm.
+
+## Links
+
+- Repository: https://github.com/mrdiamondhands/eval-guardrail-hitl-adapter
+- README: https://github.com/mrdiamondhands/eval-guardrail-hitl-adapter/blob/main/README.md
+- $495 AI agent audit: https://buy.stripe.com/bJeeVcdgh4YLcVW5LJ3kt3s
+- Company hub: https://hivibesllc.com
+- X: https://x.com/HiVibesLLC
+
+## License
+
+MIT. Copyright (c) 2026 Hi Vibes LLC.
